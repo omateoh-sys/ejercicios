@@ -1,0 +1,13 @@
+package ejercicios.finanzas;
+
+public class Cuenta {
+    protected double saldo;
+
+    public Cuenta(double saldo) {
+        this.saldo = saldo;
+    }
+
+    public void retirar(double monto) {
+        this.saldo -= monto;
+    }
+}
